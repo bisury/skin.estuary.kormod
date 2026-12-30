@@ -92,5 +92,5 @@ Actions 실행 상태: 저장소 **Actions** 탭에서 확인.
 
 ## 6. 폰트 라이선스
 
-저장소에 포함된 폰트(Gmarket Sans, 넥슨 Lv.1 고딕, 한게임 포커, Paperlogy 등)는
+저장소에 포함된 폰트(Gmarket Sans, 넥슨 Lv.1 고딕, 나눔스퀘어 네오, Paperlogy 등)는
 각 제작사의 라이선스 정책을 따른다. 재배포 전 각 폰트의 사용 조건을 확인할 것.
