@@ -20,7 +20,7 @@ Kodi에 저장소를 등록하고 스킨을 설치한다. 이 과정은 기기�
    이름은 자유롭게 (예: `bisury`) → **확인**
 3. **설정 → 시스템 → 애드온 → 알 수 없는 소스** 허용 (최초 1회)
 4. 홈으로 나가서 **애드온** → 좌측 상단의 패키지 아이콘(상자) → **zip 파일에서 설치**
-5. 파일 목록에서 추가한 소스(`bisury`) → `repository.bisury-1.0.0.zip` 선택
+5. 파일 목록에서 추가한 소스(`bisury`) → `repository.bisury-1.0.1.zip` 선택
 6. 우측 상단 알림으로 **"bisury Kodi Add-ons 애드온이 설치되었습니다"** 확인
 7. **애드온 → 저장소에서 설치** → **bisury Kodi Add-ons** → **스킨** → **Estuary MOD KOR** → 설치
 8. 설치 후 스킨 변경 여부를 물으면 **예** 선택
@@ -86,11 +86,11 @@ Actions 실행 상태: 저장소 **Actions** 탭에서 확인.
 | 경로 | 설명 |
 |---|---|
 | `.github/workflows/publish.yml` | 자동 배포 워크플로우 (push to main / 수동 실행) |
-| `repo-addon/repository.bisury/addon.xml` | Kodi 저장소 애드온 정의 (버전 1.0.0 고정) |
+| `repo-addon/repository.bisury/addon.xml` | Kodi 저장소 애드온 정의 (버전 1.0.1 고정) |
 | `repo-addon/index.html` | 배포 페이지 (현재 버전 표시) |
 | `build.bat` | Windows 로컬 수동 빌드 스크립트 |
 
 ## 6. 폰트 라이선스
 
-저장소에 포함된 폰트(Gmarket Sans, 넥슨 Lv.1 고딕, 한게임 포커, Paperlogy 등)는
+저장소에 포함된 폰트(Gmarket Sans, 넥슨 Lv.1 고딕, 나눔스퀘어 네오, Paperlogy 등)는
 각 제작사의 라이선스 정책을 따른다. 재배포 전 각 폰트의 사용 조건을 확인할 것.

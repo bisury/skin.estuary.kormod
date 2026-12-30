@@ -101,7 +101,7 @@ jobs:
           cp "dist/skin.estuary.kormod-$VERSION.zip" \
              "pages/zips/skin.estuary.kormod/skin.estuary.kormod-$VERSION.zip"
           cp repo-addon/repository.bisury/addon.xml repo-zip/repository.bisury/addon.xml
-          (cd repo-zip && zip -qr ../pages/repository.bisury-1.0.0.zip repository.bisury)
+          (cd repo-zip && zip -qr ../pages/repository.bisury-1.0.1.zip repository.bisury)
           cp repo-addon/index.html pages/index.html
 
       - name: Setup Pages
